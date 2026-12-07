@@ -1,0 +1,7 @@
+# Dependencies for the Flight Price Prediction project
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+openpyxl
